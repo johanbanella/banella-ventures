@@ -1,0 +1,24 @@
+
+<svg xmlns='http://www.w3.org/2000/svg' width='960' height='240' viewBox='0 0 720 200' role='img' aria-label='Banella Bots'>
+  <defs>
+    <linearGradient id='steel_bots' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' stop-color='#EDEDED'/>
+      <stop offset='50%' stop-color='#C9C9C9'/>
+      <stop offset='100%' stop-color='#A0A0A0'/>
+    </linearGradient>
+    <filter id='glow_bots' x='-50%' y='-50%' width='200%' height='200%'>
+      <feGaussianBlur stdDeviation='6' result='coloredBlur'/>
+      <feMerge>
+        <feMergeNode in='coloredBlur'/>
+        <feMergeNode in='SourceGraphic'/>
+      </feMerge>
+    </filter>
+    <style>
+      .brand { font: 700 58px 'Playfair Display', 'Times New Roman', serif; fill: url(#steel_bots); }
+      .div   { font: 600 20px 'Inter', Arial, sans-serif; fill: #F77F00; letter-spacing: .12em; text-transform: uppercase; }
+    </style>
+  </defs>
+  <rect x='0' y='24' width='10' height='152' rx='3' fill='#F77F00' opacity='.8' filter='url(#glow_bots)'/>
+  <text x='28' y='96' class='brand'>Banella Ventures</text>
+  <text x='30' y='140' class='div'>Banella Bots</text>
+</svg>

@@ -1,0 +1,16 @@
+
+<svg xmlns='http://www.w3.org/2000/svg' width='960' height='240' viewBox='0 0 720 180' role='img' aria-label='Banella Ventures'>
+  <defs>
+    <linearGradient id='steel' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' stop-color='#F2F2F2'/>
+      <stop offset='50%' stop-color='#CFCFCF'/>
+      <stop offset='100%' stop-color='#9E9E9E'/>
+    </linearGradient>
+    <style>
+      .brand { font: 700 64px 'Playfair Display', 'Times New Roman', serif; fill: url(#steel); letter-spacing: .5px; }
+      .tag   { font: 500 18px 'Inter', Arial, sans-serif; fill: #C8C8C8; letter-spacing: .14em; text-transform: uppercase; }
+    </style>
+  </defs>
+  <text x='24' y='92' class='brand'>Banella Ventures</text>
+  <text x='26' y='128' class='tag'>ELEGANT DIGITAL CRAFTSMANSHIP</text>
+</svg>
